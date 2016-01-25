@@ -27,7 +27,6 @@
 	
 **Test ID:** PLA-002
 
-
 **Test name:** Run Placing Tool with invalid input file
 
 **Precondition:** Input XML file with Mapping tool has been generated. 
@@ -45,7 +44,7 @@ ules\Java3Projects.graph -m 12345.xml
 	
 **Test ID:** PLA-003
 
-**Test name:** Run Placing Tool with with valid input and with help
+**Test name:** Run Placing Tool with valid input and with help
 
 **Precondition:** Input XML file with Mapping tool has been generated. 
 
@@ -87,7 +86,7 @@ ules\Java3Projects.graph -m 12345.xml
 	
 **Test ID:** PLA-005
 
-**Test name:** Run Placing Tool with with valid input file, and with invalid output
+**Test name:** Run Placing Tool with valid input file, and with invalid output
 
 **Precondition:** Input XML file with Mapping tool has been generated. 
 
@@ -110,7 +109,7 @@ ules\Java3Projects.graph -m 12345.xml
 	
 **Test ID:** PLA-006
 
-**Test name:** Run Placing Tool with with valid  input and with valid layout value. 
+**Test name:** Run Placing Tool with valid input and with valid layout value. 
 
 **Precondition:** Input XML file with Mapping tool has been generated. 
 
@@ -134,7 +133,7 @@ ules\Java3Projects.graph -m 12345.xml
 
 **Test ID:** PLA-007
 
-**Test name:** Run Placing Tool with with valid input and with invalid layout value. 
+**Test name:** Run Placing Tool with valid input and with invalid layout value. 
 
 **Precondition:** Input XML file with Mapping tool has been generated. 
 
@@ -156,7 +155,7 @@ java -jar codemetropolis-toolchain-placing-1.3.jar -i Modules\Mapping_output.xml
 
 **Test ID:** PLA-008
 
-**Test name:** Run Placing Tool with with valid input and with valid map value. 
+**Test name:** Run Placing Tool with valid input and with valid map value. 
 
 **Precondition:** Input XML file with Mapping tool has been generated. 
 
@@ -181,7 +180,7 @@ java -jar codemetropolis-toolchain-placing-1.3.jar -i Modules\Mapping_output.xml
 
 **Test ID:** PLA-009
 
-**Test name:** Run Placing Tool with valid  input and with invalid map value. 
+**Test name:** Run Placing Tool with valid input and with invalid map value. 
 
 **Precondition:** Input XML file with Mapping tool has been generated. 
 
@@ -200,9 +199,9 @@ java -jar codemetropolis-toolchain-placing-1.3.jar -i Modules\Mapping_output.xml
 
 **Test ID:**	PLA-010
 
-**Test name:**	Run Placing Tool with with empty input value. 
+**Test name:**	Run Placing Tool with empty input value. 
 
-**Precondition:**	Input XML file with Mapping tool has been generated. 
+**Precondition:** Input XML file with Mapping tool has been generated. 
 
 **Steps:**
 * Open a command line. 
@@ -219,7 +218,7 @@ java -jar codemetropolis-toolchain-placing-1.3.jar -i Modules\Mapping_output.xml
 
 **Test ID:** PLA-011
 
-**Test name:** Run Placing Tool with with valid input and with empty output.
+**Test name:** Run Placing Tool with valid input and with empty output.
 
 **Precondition:** Input XML file with Mapping tool has been generated. 
 
@@ -237,7 +236,7 @@ java -jar codemetropolis-toolchain-placing-1.3.jar -i Modules\Mapping_output.xml
 
 **Test ID:** PLA-012
 
-**Test name:** Run Placing Tool with with valid input and with empty layout.
+**Test name:** Run Placing Tool with valid input and with empty layout.
 
 **Precondition:** Input XML file with Mapping tool has been generated. 
 
