@@ -3,7 +3,7 @@
 
 **Test ID:** PLA-001
 
-**Test name:** Run Placing Tool with with valid  input file
+**Test name:** Run Placing Tool with valid input file
 
 **Precondition:** Input XML file with Mapping tool has been generated. 
 
