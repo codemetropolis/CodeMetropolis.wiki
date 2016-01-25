@@ -13,12 +13,12 @@
 
 **Expected Result**:
 * The Placing tool will be successfully executed with the following messages: 
-* Placing: Reading input file...
-* Placing: Reading input file done.
-* Placing: Calculating building sizes and positions...
-* Placing: Calculating building sizes and positions done.
-* Placing: Generating input for rendering...
-* Placing: Generating input for rendering done.
+** Placing: Reading input file...
+** Placing: Reading input file done.
+** Placing: Calculating building sizes and positions...
+** Placing: Calculating building sizes and positions done.
+** Placing: Generating input for rendering...
+** Placing: Generating input for rendering done.
 * The output XML will successfully generated with the default placingToRendering.xml. 
 
 
@@ -33,8 +33,7 @@
 
 **Steps:**
 * Open a command line. 
-* Run Placing Tool with an invalid input file, for example: java -jar codemetropolis-toolchain-Placing-1.3.jar -i Mod
-ules\Java3Projects.graph -m 12345.xml
+* Run Placing Tool with an invalid input file, for example: java -jar codemetropolis-toolchain-placing-1.3.jar -i g:\Modules\Mapping_output.xml
 
 **Expected Result**: Placing tool will display an error message: Error: The given input XML does not exits.
 
@@ -60,11 +59,11 @@ ules\Java3Projects.graph -m 12345.xml
 ***
 
 	
-**Test ID:**	PLA-004
+**Test ID:** PLA-004
 
-**Test name:**	Run Placing Tool with valid input and with valid output
+**Test name:** Run Placing Tool with valid input and with valid output
 
-**Precondition:**	Input XML file with Mapping tool has been generated. 
+**Precondition:** Input XML file with Mapping tool has been generated. 
 
 **Steps:**
 * Open a command line. 
@@ -72,12 +71,12 @@ ules\Java3Projects.graph -m 12345.xml
 
 **Expected Result**:
 * The Placing tool will be successfully executed with the following messages: 
-* Placing: Reading input file...
-* Placing: Reading input file done.
-* Placing: Calculating building sizes and positions...
-* Placing: Calculating building sizes and positions done.
-* Placing: Generating input for rendering...
-* Placing: Generating input for rendering done.
+** Placing: Reading input file...
+** Placing: Reading input file done.
+** Placing: Calculating building sizes and positions...
+** Placing: Calculating building sizes and positions done.
+** Placing: Generating input for rendering...
+** Placing: Generating input for rendering done.
 * The output XML will be generated to the given path with the given name. 
 
 
@@ -96,12 +95,12 @@ ules\Java3Projects.graph -m 12345.xml
 
 **Expected Result**:
 * The Placing tool will display an error message:
-* Placing: Reading input file...
-* Placing: Reading input file done.
-* Placing: Calculating building sizes and positions...
-* Placing: Calculating building sizes and positions done.
-* Placing: Generating input for rendering...
-* codemetropolis.toolchain.commons.cmxml.exceptions.CmxmlWriterException: javax.xml.transform.TransformerException: java.io.FileNotFoundException: g:\Modules\Placing_output.xml (A rendszer nem találja a megadott elérési utat)
+** Placing: Reading input file...
+** Placing: Reading input file done.
+** Placing: Calculating building sizes and positions...
+** Placing: Calculating building sizes and positions done.
+** Placing: Generating input for rendering...
+** codemetropolis.toolchain.commons.cmxml.exceptions.CmxmlWriterException: javax.xml.transform.TransformerException: java.io.FileNotFoundException: g:\Modules\Placing_output.xml (A rendszer nem találja a megadott elérési utat)
 
 
 ***
@@ -119,12 +118,12 @@ ules\Java3Projects.graph -m 12345.xml
 
 **Expected Result**:
 * The Placing tool will be successfully executed with the following messages: 
-* Placing: Reading input file...
-* Placing: Reading input file done.
-* Placing: Calculating building sizes and positions...
-* Placing: Calculating building sizes and positions done.
-* Placing: Generating input for rendering...
-* Placing: Generating input for rendering done.
+** Placing: Reading input file...
+** Placing: Reading input file done.
+** Placing: Calculating building sizes and positions...
+** Placing: Calculating building sizes and positions done.
+** Placing: Generating input for rendering...
+** Placing: Generating input for rendering done.
 * Output will be the default, placingToRendering.xml.
 	
 
@@ -140,14 +139,14 @@ ules\Java3Projects.graph -m 12345.xml
 **Steps:**
 * Open a command line. 
 * Run Placing Tool with a valid input and with invalid layout value, for example: 
-java -jar codemetropolis-toolchain-placing-1.3.jar -i Modules\Mapping_output.xml -l teszt"
+java -jar codemetropolis-toolchain-placing-1.3.jar -i Modules\Mapping_output.xml -l teszt
 
 **Expected Result**:
 * The Placing tool will display an error message: 
-* Placing: Reading input file...
-* Placing: Reading input file done.
-* Placing: Calculating building sizes and positions...
-* Exception in thread "main" java.lang.IllegalArgumentException: No enum constant codemetropolis.toolchain.placing.layout.LayoutAlgorithm.TESZT
+** Placing: Reading input file...
+** Placing: Reading input file done.
+** Placing: Calculating building sizes and positions...
+** Exception in thread "main" java.lang.IllegalArgumentException: No enum constant codemetropolis.toolchain.placing.layout.LayoutAlgorithm.TESZT
 	
 
 ***
@@ -165,12 +164,12 @@ java -jar codemetropolis-toolchain-placing-1.3.jar -i Modules\Mapping_output.xml
 
 **Expected Result**:
 * The Placing tool will be successfully executed with the following messages: 
-* Placing: Reading input file...
-* Placing: Reading input file done.
-* Placing: Calculating building sizes and positions...
-* Placing: Calculating building sizes and positions done.
-* Placing: Generating input for rendering...
-* Placing: Generating input for rendering done.
+** Placing: Reading input file...
+** Placing: Reading input file done.
+** Placing: Calculating building sizes and positions...
+** Placing: Calculating building sizes and positions done.
+** Placing: Generating input for rendering...
+** Placing: Generating input for rendering done.
 * A popup window will appear with the graphically represented code sturcture, like a map. 
 * Output will be the default, placingToRendering.xml.
 
@@ -190,8 +189,8 @@ java -jar codemetropolis-toolchain-placing-1.3.jar -i Modules\Mapping_output.xml
 
 **Expected Result**:
 * The tool will display an error message: 
-* Error: Incorrect command line arguments.
-* Usage: java -jar placing.jar -i <inputFile> [-o <outputFile>] [-m]
+** Error: Incorrect command line arguments.
+** Usage: java -jar placing.jar -i <inputFile> [-o <outputFile>] [-m]
 
 	
 ***
@@ -209,8 +208,8 @@ java -jar codemetropolis-toolchain-placing-1.3.jar -i Modules\Mapping_output.xml
 
 **Expected Result**:
 * The tool will display an error message: 
-* Error: Incorrect command line arguments.
-* Usage: java -jar placing.jar -i <inputFile> [-o <outputFile>] [-m]
+** Error: Incorrect command line arguments.
+** Usage: java -jar placing.jar -i <inputFile> [-o <outputFile>] [-m]
 
 	
 ***
@@ -228,8 +227,8 @@ java -jar codemetropolis-toolchain-placing-1.3.jar -i Modules\Mapping_output.xml
 
 **Expected Result**:
 * The tool will display an error message: 
-* Error: Incorrect command line arguments.
-* Usage: java -jar placing.jar -i <inputFile> [-o <outputFile>] [-m]
+** Error: Incorrect command line arguments.
+** Usage: java -jar placing.jar -i <inputFile> [-o <outputFile>] [-m]
 
 ***
 
@@ -246,5 +245,5 @@ java -jar codemetropolis-toolchain-placing-1.3.jar -i Modules\Mapping_output.xml
 
 **Expected Result**:
 * The tool will display an error message: 
-* Error: Incorrect command line arguments.
-* Usage: java -jar Placing.jar -i <graphFile> -m <PlacingFile> [-o <outputFile>]
+** Error: Incorrect command line arguments.
+** Usage: java -jar Placing.jar -i <graphFile> -m <PlacingFile> [-o <outputFile>]
