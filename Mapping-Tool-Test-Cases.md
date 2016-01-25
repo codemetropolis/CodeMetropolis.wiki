@@ -5,7 +5,7 @@
 
 **Test ID**: MAP-001
 
-**Test name**: Run Mapping Tool with with valid  input and valid mapping file
+**Test name**: Run Mapping Tool with valid input and valid mapping file
 
 **Precondition**:	-
 
@@ -32,7 +32,7 @@
 
 **Test ID**: MAP-002
 
-**Test name**: Run Mapping Tool with valid  input and invalid mapping file
+**Test name**: Run Mapping Tool with valid input and invalid mapping file
 
 **Precondition**: -
 
@@ -49,7 +49,7 @@ java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\Java3Projects.grap
 
 **Test ID**: MAP-003
 
-**Test name**: Run Mapping Tool with with invalid input and valid mapping file
+**Test name**: Run Mapping Tool with invalid input and valid mapping file
 
 **Precondition**: -
 
@@ -69,7 +69,7 @@ java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\Java3Projects.grap
 	
 **Test ID**: MAP-004
 
-**Test name**: Run Mapping Tool with with valid input and mapping file, and with help
+**Test name**: Run Mapping Tool with valid input and mapping file, and with help
 
 **Precondition**: - 
 
@@ -85,7 +85,7 @@ java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\Java3Projects.grap
 
 **Test ID**: MAP-005
 
-**Test name**: Run Mapping Tool with with valid input and mapping file, and with valid output
+**Test name**: Run Mapping Tool with valid input and mapping file, and with valid output
 
 **Precondition**: -
 
@@ -111,7 +111,7 @@ java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\Java3Projects.grap
 
 **Test ID**: MAP-006
 
-**Test name**: Run Mapping Tool with with valid input and mapping file, and with invalid output
+**Test name**: Run Mapping Tool with valid input and mapping file, and with invalid output
 
 **Precondition**: -
 
@@ -136,7 +136,7 @@ java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\Java3Projects.grap
 
 **Test ID**: MAP-007
 
-**Test name**: Run Mapping Tool with with valid  input and valid mapping file, with valid scale value. 
+**Test name**: Run Mapping Tool with valid input and valid mapping file, with valid scale value. 
 
 **Precondition**: -
 
@@ -163,7 +163,7 @@ java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\Java3Projects.grap
 	
 **Test ID**: MAP-008
 
-**Test name**: Run Mapping Tool with with valid input and valid mapping file, with invalid scale value. 
+**Test name**: Run Mapping Tool with valid input and valid mapping file, with invalid scale value. 
 
 **Precondition**: -
 
@@ -182,7 +182,7 @@ java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\Java3Projects.grap
 
 **Test ID**: MAP-009
 
-**Test name**: Run Mapping Tool with with valid input and valid mapping file, with too big scale value. 
+**Test name**: Run Mapping Tool with valid input and valid mapping file, with too big scale value. 
 
 **Precondition**: -
 
@@ -199,7 +199,7 @@ java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\Java3Projects.grap
 
 **Test ID**: MAP-010
 
-**Test name**: Run Mapping Tool with with valid input and valid mapping file, with valid nested value. 
+**Test name**: Run Mapping Tool with valid input and valid mapping file, with valid nested value. 
 
 **Precondition**: -
 
@@ -226,7 +226,7 @@ java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\Java3Projects.grap
 
 **Test ID**: MAP-011
 
-**Test name**: Run Mapping Tool with with valid  input and valid mapping file, with invalid nested value. 
+**Test name**: Run Mapping Tool with valid input and valid mapping file, with invalid nested value. 
 
 **Precondition**: -
 
@@ -245,7 +245,7 @@ java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\Java3Projects.grap
 
 **Test ID**: MAP-012
 
-**Test name**: Run Mapping Tool with with empty input and valid mapping file. 
+**Test name**: Run Mapping Tool with empty input and valid mapping file. 
 
 **Precondition**: -
 
@@ -264,7 +264,7 @@ java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\Java3Projects.grap
 
 **Test ID**: MAP-013
 
-**Test name**: Run Mapping Tool with with valid input and empty mapping file. 
+**Test name**: Run Mapping Tool with valid input and empty mapping file. 
 
 **Precondition**: -
 
@@ -283,7 +283,7 @@ java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\Java3Projects.grap
 
 **Test ID**: MAP-014
 
-**Test name**: Run Mapping Tool with with valid input, valid mapping file and with empty output.
+**Test name**: Run Mapping Tool with valid input, valid mapping file and with empty output.
 
 **Precondition**: -
 
@@ -303,7 +303,7 @@ java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\Java3Projects.grap
 
 **Test ID**: MAP-015
 
-**Test name**: Run Mapping Tool with with valid input, valid mapping file and with empty scale.
+**Test name**: Run Mapping Tool with valid input, valid mapping file and with empty scale.
 
 **Precondition**: -
 
