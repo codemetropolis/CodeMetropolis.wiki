@@ -1,6 +1,5 @@
-</hr>
-***
 
+***
 
 
 **Test ID**: MAP-001
@@ -14,18 +13,18 @@
 * Run Mapping Tool with a valid input and valid mapping file, for example: java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\Java3Projects.graph -m mapping.xml"
 
 **Expected Result**:
-* The Mapping tool will be successfully executed with the following messages: 
-* Mapping: Reading map file...
-* Mapping: Reading map file done.
-* Mapping: Reading graph file...
-* Mapping: Reading graph file done.
-* Mapping: Linking metrics to buildables...
-* Mapping: Linking metrics to buildables done.
-* Mapping: Generating input for placing...
-* Mapping: Generating input for placing done.
-* Output will be the default, mappingToPlacing.xml. 
+* The Mapping tool will be successfully executed with the following messages:    
+-- Mapping: Reading map file...    
+-- Mapping: Reading map file done.     
+-- Mapping: Reading graph file...     
+-- Mapping: Reading graph file done.    
+-- Mapping: Linking metrics to buildables...    
+-- Mapping: Linking metrics to buildables done.    
+-- Mapping: Generating input for placing...    
+-- Mapping: Generating input for placing done.    
+* Output will be the default, mappingToPlacing.xml.    
 
-</hr>
+
 ***
 
 
@@ -43,7 +42,7 @@ java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\Java3Projects.grap
 
 **Expected Result**: Mapping tool will display an error message: The system couldn't find the given mapping file. 
 	
-</hr>
+
 ***
 
 
@@ -57,13 +56,14 @@ java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\Java3Projects.grap
 * Open a command line. 
 * Run Mapping Tool with an invalid input and valid mapping file, for example: java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\Java333Projects.graph -m mapping.xml
 
-**Expected Result**:
-* Mapping: Reading map file...
-* Mapping: Reading map file done.
-* Mapping: Reading graph file...
-* Exception in thread "main" columbus.ColumbusException: File Modules\Java333Projects.graph not found!
+**Expected Result**: 
+* Message on command line:        
+-- Mapping: Reading map file...    
+-- Mapping: Reading map file done.    
+-- Mapping: Reading graph file...    
+-- Exception in thread "main" columbus.ColumbusException: File Modules\Java333Projects.graph not found!
 
-</hr>
+
 ***
 
 	
@@ -77,9 +77,12 @@ java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\Java3Projects.grap
 * Open a command line. 
 * Run Mapping Tool with a valid input, valid mapping file and with -h parameter, for example: java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\Java3Projects.graph -m mapping.xml -h
 
-**Expected Result**:	Message on command line: CodeMetropolis Toolchain Mapping (c) University of Szeged, Department of Software Engineering 	Usage: java -jar mapping.jar -i <graphFile> -m <mappingFile> [-o <outputFile>]
+**Expected Result**:
+* Message on command line:     
+-- CodeMetropolis Toolchain Mapping (c) University of Szeged, Department of Software Engineering     
+-- Usage: java -jar mapping.jar -i <graphFile> -m <mappingFile> [-o <outputFile>]
 	
-</hr>
+
 ***
 
 
@@ -93,20 +96,20 @@ java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\Java3Projects.grap
 * Open a command line. 
 * Run Mapping Tool with a valid input, valid mapping file and with valid -o parameter, for example: java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\Java3Projects.graph -m mapping.xml -o Modules\Mapping_output.xml
 
-**Expected Result**: The Mapping tool will be successfully executed with the following messages: 
-* Mapping: Reading map file...
-* Mapping: Reading map file done.
-* Mapping: Reading graph file...
-* Mapping: Reading graph file done.
-* Mapping: Linking metrics to buildables...
-* Mapping: Linking metrics to buildables done.
-* Mapping: Generating input for placing...
-* Mapping: Generating input for placing done.
+**Expected Result**:
+* The Mapping tool will be successfully executed with the following messages:    
+-- Mapping: Reading map file...    
+-- Mapping: Reading map file done.    
+-- Mapping: Reading graph file...     
+-- Mapping: Reading graph file done.    
+-- Mapping: Linking metrics to buildables...    
+-- Mapping: Linking metrics to buildables done.     
+-- Mapping: Generating input for placing...     
+-- Mapping: Generating input for placing done.     
 * The output will be the given output file, in Modules folder, Mapping_output.xml. 
 	
-</hr>
-***
 
+***
 
 
 **Test ID**: MAP-006
@@ -120,17 +123,17 @@ java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\Java3Projects.grap
 * Run Mapping Tool with a valid input, valid mapping file and with invalid -o parameter, for example:  java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\Java3Projects.graph -m mapping.xml -o \Mapping_output.xml"
 
 **Expected Result**:
-* The Mapping tool will display an error message:
-* Mapping: Reading map file...
-* Mapping: Reading map file done.
-* Mapping: Reading graph file...
-* Mapping: Reading graph file done.
-* Mapping: Linking metrics to buildables...
-* Mapping: Linking metrics to buildables done.
-* Mapping: Generating input for placing...
-* codemetropolis.toolchain.commons.cmxml.exceptions.CmxmlWriterException: javax.xml.transform.TransformerException: java.io.FileNotFoundException: g:\Mapping_output.xml (A rendszer nem találja a megadott elérési utat)
+* The Mapping tool will display an error message:    
+-- Mapping: Reading map file...    
+-- Mapping: Reading map file done.     
+-- Mapping: Reading graph file...    
+-- Mapping: Reading graph file done.    
+-- Mapping: Linking metrics to buildables...     
+-- Mapping: Linking metrics to buildables done.    
+-- Mapping: Generating input for placing...    
+-- codemetropolis.toolchain.commons.cmxml.exceptions.CmxmlWriterException: javax.xml.transform.TransformerException: java.io.FileNotFoundException: g:\Mapping_output.xml (A rendszer nem találja a megadott elérési utat)
 	
-</hr>
+
 ***
 
 
@@ -145,20 +148,19 @@ java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\Java3Projects.grap
 * Run Mapping Tool with a valid input and valid mapping file, and with valid scale value, for example: java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\Java3Projects.graph -m mapping.xml -s 1.1
 
 **Expected Result**:
-* The Mapping tool will be successfully executed with the following messages: 
-* Mapping: Reading map file...
-* Mapping: Reading map file done.
-* Mapping: Reading graph file...
-* Mapping: Reading graph file done.
-* Mapping: Linking metrics to buildables...
-* Mapping: Linking metrics to buildables done.
-* Mapping: Generating input for placing...
-* Mapping: Generating input for placing done.
-* Output will be the default, mappingToPlacing.xml. 
+* The Mapping tool will be successfully executed with the following messages:    
+-- Mapping: Reading map file...       
+-- Mapping: Reading map file done.     
+-- Mapping: Reading graph file...     
+-- Mapping: Reading graph file done.    
+-- Mapping: Linking metrics to buildables...    
+-- Mapping: Linking metrics to buildables done.    
+-- Mapping: Generating input for placing...     
+-- Mapping: Generating input for placing done.    
+-- Output will be the default, mappingToPlacing.xml. 
 	
-</hr>
-***
 
+***
 
 	
 **Test ID**: MAP-008
@@ -193,7 +195,7 @@ java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\Java3Projects.grap
 
 **Expected Result**: Error: a given scale value is too big.
 	
-</hr>
+
 ***
 
 
@@ -209,18 +211,18 @@ java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\Java3Projects.grap
 java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\Java3Projects.graph -m mapping.xml -n
 
 **Expected Result**:
-* The Mapping tool will be successfully executed with the following messages: 
-* Mapping: Reading map file...
-* Mapping: Reading map file done.
-* Mapping: Reading graph file...
-* Mapping: Reading graph file done.
-* Mapping: Linking metrics to buildables...
-* Mapping: Linking metrics to buildables done.
-* Mapping: Generating input for placing...
-* Mapping: Generating input for placing done.
+* The Mapping tool will be successfully executed with the following messages:     
+-- Mapping: Reading map file...    
+-- Mapping: Reading map file done.    
+-- Mapping: Reading graph file...    
+-- Mapping: Reading graph file done.    
+-- Mapping: Linking metrics to buildables...     
+-- Mapping: Linking metrics to buildables done.    
+-- Mapping: Generating input for placing...    
+-- Mapping: Generating input for placing done.    
 * Output will be the default, mappingToPlacing.xml. 
 	
-</hr>
+
 ***
 
 
@@ -234,12 +236,12 @@ java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\Java3Projects.grap
 * Open a command line. 
 * Run Mapping Tool with a valid input and valid mapping file,  and with invalid nested value, for example: java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\Java3Projects.graph -m mapping.xml -n false"
 
-**Expected Result**:
-* The tool will display an error message: 
-* Error: Incorrect command line arguments.
-* Usage: java -jar mapping.jar -i <graphFile> -m <mappingFile> [-o <outputFile>]
+**Expected Result**: 
+* The tool will display an error message:      
+-- Error: Incorrect command line arguments.   
+-- Usage: java -jar mapping.jar -i <graphFile> -m <mappingFile> [-o <outputFile>]   
 	
-</hr>
+
 ***
 
 
@@ -254,11 +256,11 @@ java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\Java3Projects.grap
 * Run Mapping Tool with an empty input and valid mapping file, for example: java -jar codemetropolis-toolchain-mapping-1.3.jar -i -m mapping.xml"
 
 **Expected Result**:
-* The tool will display an error message: 
-* Error: Incorrect command line arguments.
-* Usage: java -jar mapping.jar -i <graphFile> -m <mappingFile> [-o <outputFile>]
+* The tool will display an error message:     
+-- Error: Incorrect command line arguments.    
+-- Usage: java -jar mapping.jar -i <graphFile> -m <mappingFile> [-o <outputFile>]
 	
-</hr>
+
 ***
 
 
@@ -273,11 +275,11 @@ java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\Java3Projects.grap
 * Run Mapping Tool with a valid input and empty mapping file, for example: java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\Java3Projects.graph -m
 
 **Expected Result**:
-* The tool will display an error message: 
-* Error: Incorrect command line arguments.
-* Usage: java -jar mapping.jar -i <graphFile> -m <mappingFile> [-o <outputFile>]
+* The tool will display an error message:         
+-- Error: Incorrect command line arguments.         
+-- Usage: java -jar mapping.jar -i <graphFile> -m <mappingFile> [-o <outputFile>]
 	
-</hr>
+
 ***
 
 
@@ -293,11 +295,11 @@ java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\Java3Projects.grap
 java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\Java3Projects.graph -m mapping.xml -o
 
 **Expected Result**:
-* The tool will display an error message: 
-* Error: Incorrect command line arguments.
-* Usage: java -jar mapping.jar -i <graphFile> -m <mappingFile> [-o <outputFile>]
+* The tool will display an error message:       
+-- Error: Incorrect command line arguments.       
+-- Usage: java -jar mapping.jar -i <graphFile> -m <mappingFile> [-o <outputFile>]
 	
-</hr>
+
 ***
 
 
@@ -309,9 +311,9 @@ java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\Java3Projects.grap
 
 **Steps**:
 * Open a command line. 
-* "Run Mapping Tool with a valid input, valid mapping file and with empty scale parameter, for example: java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\Java3Projects.graph -m mapping.xml -s"
+* Run Mapping Tool with a valid input, valid mapping file and with empty scale parameter, for example: java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\Java3Projects.graph -m mapping.xml -s
 
 **Expected Result**:
-* The tool will display an error message: 
-* Error: Incorrect command line arguments.
-* Usage: java -jar mapping.jar -i <graphFile> -m <mappingFile> [-o <outputFile>]
+* The tool will display an error message:      
+-- Error: Incorrect command line arguments.     
+-- Usage: java -jar mapping.jar -i <graphFile> -m <mappingFile> [-o <outputFile>]
