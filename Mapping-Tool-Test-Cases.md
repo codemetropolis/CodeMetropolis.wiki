@@ -61,7 +61,7 @@ java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\Java3Projects.grap
 -- Mapping: Reading map file...    
 -- Mapping: Reading map file done.    
 -- Mapping: Reading graph file...    
--- Exception in thread "main" columbus.ColumbusException: File Modules\Java333Projects.graph not found!
+-- Error: File Modules\Java333Projects.graph not found!
 
 
 ***
@@ -131,7 +131,7 @@ java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\Java3Projects.grap
 -- Mapping: Linking metrics to buildables...     
 -- Mapping: Linking metrics to buildables done.    
 -- Mapping: Generating input for placing...    
--- codemetropolis.toolchain.commons.cmxml.exceptions.CmxmlWriterException: javax.xml.transform.TransformerException: java.io.FileNotFoundException: g:\Mapping_output.xml (A rendszer nem találja a megadott elérési utat)
+-- Error: g:\Mapping_output.xml cannot found!
 	
 
 ***
