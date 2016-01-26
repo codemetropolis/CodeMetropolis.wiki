@@ -51,11 +51,11 @@
 
 **Steps:**
 * Open a command line. 
-* Run Rendering Tool with a valid input file and an invalid world path, for example: java -jar codemetropolis-toolchain-rendering-1.3.jar -i g:\Modules\Placing_output.xml -w Modules\World
+* Run Rendering Tool with a valid input file and an invalid world path, for example: java -jar codemetropolis-toolchain-rendering-1.3.jar -i Modules\Placing_output.xml -w g:\Modules\World
 
 **Expected result:**
 * The program will display an error message:    
--- java.io.FileNotFoundException: g:\Modules\World\level.dat (A rendszer nem találja a megadott elérési utat)
+-- Error: The given path of world cannot found! 
 	
 
 
@@ -64,7 +64,7 @@
 	
 **Test ID:** REN-004
 
-**Test name:** Run Rendering Tool with valid input, valid worldpath and with help
+**Test name:** Run Rendering Tool with valid input, valid world path and with help
 
 **Precondition:** Input XML file with Placing tool has been generated. 
 
