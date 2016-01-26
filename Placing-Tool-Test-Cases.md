@@ -95,12 +95,7 @@
 
 **Expected Result**:
 * The Placing tool will display an error message:
--- Placing: Reading input file...   
--- Placing: Reading input file done.    
--- Placing: Calculating building sizes and positions...     
--- Placing: Calculating building sizes and positions done.    
--- Placing: Generating input for rendering...    
--- codemetropolis.toolchain.commons.cmxml.exceptions.CmxmlWriterException: javax.xml.transform.TransformerException: java.io.FileNotFoundException: g:\Modules\Placing_output.xml (A rendszer nem találja a megadott elérési utat)
+-- Error: Output path cannot found!
 
 
 ***
@@ -143,10 +138,7 @@ java -jar codemetropolis-toolchain-placing-1.3.jar -i Modules\Mapping_output.xml
 
 **Expected Result**:
 * The Placing tool will display an error message: 
--- Placing: Reading input file...  
--- Placing: Reading input file done.   
--- Placing: Calculating building sizes and positions...   
--- Exception in thread "main" java.lang.IllegalArgumentException: No enum constant    codemetropolis.toolchain.placing.layout.LayoutAlgorithm.TESZT
+-- Error: Wrong layout parameter!
 	
 
 ***
