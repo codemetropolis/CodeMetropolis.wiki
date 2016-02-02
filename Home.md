@@ -2,6 +2,8 @@ Welcome to the CodeMetropolis wiki!
 
 Cumulative flow diagram: https://docs.google.com/spreadsheets/d/12WAAlJYf1H3XvC4GrA3H2rUUWhp40h-Pk7q3AH5ONwg/edit?usp=sharing
 
+[[Learning]]
+
 Let's see the whole progress in the following diagram: 
 
 ![Process of generating city from code](https://github.com/geryxyz/CodeMetropolis/blob/gh-pages/images/process_simple.png)
