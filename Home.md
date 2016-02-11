@@ -4,6 +4,8 @@ Cumulative flow diagram: https://docs.google.com/spreadsheets/d/12WAAlJYf1H3XvC4
 
 [[Learning]]
 
+[[SonarQube]]
+
 Let's see the whole progress in the following diagram: 
 
 ![Process of generating city from code](https://github.com/geryxyz/CodeMetropolis/blob/gh-pages/images/process_simple.png)
