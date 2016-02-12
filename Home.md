@@ -14,15 +14,51 @@ Running SourceMeter, we get the graph file, which is required for the Mapping To
 
 The mapping file is an XML file, which contains the definition of different metrics:
 
-![Part of the mapping file](https://github.com/geryxyz/CodeMetropolis/blob/gh-pages/images/mapping_file_explanation.jpg)
+~~~ xml
+ <linking>
+      <source name="Method" from="McCC" />
+      <target name="floor" to="character" />
+      <conversions>
+           <conversion type="quantization">
+                <parameter name="level0" value="glass" />
+                <parameter name="level1" value="sand" />
+                <parameter name="level2" value="planks" />
+                <parameter name="level3" value="stone" />
+                <parameter name="level4" value="obsidian" />
+           </conversion>
+      </conversions>
+ </linking>
+~~~
 
 This is the input of the Mapping Tool. The output is also an XML, which will be the input of the Placing Tool: 
 
-![Part of the mappingToPlacing.xml](https://github.com/geryxyz/CodeMetropolis/blob/gh-pages/images/mappingToPlacing.jpg)
+~~~ xml
+<buildable id="8b224e44-26f8-4ab3-94b0-7831238e3d7a" name="void performExp()" type="floor">
+    <position x="0" y="0" z="0"/>
+    <size x="9" y="17" z="11"/>
+    <attributes>
+        <attribute name="external_character" value="metal"/>
+        <attribute name="character" value="glass"/>
+        <attribute name="torches" value="1"/>
+    </attributes>
+    <children/>
+</buildable>
+~~~ 
 
 The Placing tool generates an XML file, which will be the input of the Rendering Tool. This picture shows a part of it: 
 
-![Part of the placingToRendering.xml](https://github.com/geryxyz/CodeMetropolis/blob/gh-pages/images/placingToRendering.jpg)
+~~~ xml
+<buildable id="8b224e44-26f8-4ab3-94b0-7831238e3d7a" name="void performExp()" type="floor">
+    <position x="26" y="63" z="76"/>
+    <size x="9" y="17" z="11"/>
+    <attributes>
+        <attribute name="external_character" value="metal"/>
+        <attribute name="character" value="glass"/>
+        <attribute name="torches" value="1"/>
+    </attributes>
+    <children/>
+</buildable>
+~~~
 
 The output XML of Mapping and Placing Tool are very similar at first sight. The main difference between them is that the mappingToPlacing.xml contains only the structure and the main attributes of the city, while the second one describes the size of inner buildings, like floor and cellar.
 
