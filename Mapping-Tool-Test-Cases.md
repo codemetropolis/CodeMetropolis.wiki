@@ -61,7 +61,7 @@ java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\converterOutput.xm
 -- Mapping: Reading map file...    
 -- Mapping: Reading map file done.    
 -- Mapping: Reading graph file...    
--- Error: File Modules\converterOutput3333.xml.graph not found!
+-- Error: File Modules\converterOutput3333.xml not found!
 
 
 ***
