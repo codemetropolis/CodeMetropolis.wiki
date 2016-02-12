@@ -112,6 +112,6 @@
 * Run Converter Tool with a valid input and with empty output, for example: java -jar converter.jar -i Modules\Mapping_output.xml -o  
 
 **Expected Result**:
-* The tool will display an error message: 
+* The tool will display an error message:        
 ⋅⋅ Error: Incorrect command line arguments.       
 ⋅⋅ Usage: java -jar converter.jar -i <input> -o <outputFile>        
