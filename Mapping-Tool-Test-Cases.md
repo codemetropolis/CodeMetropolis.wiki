@@ -80,7 +80,7 @@ java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\converterOutput.xm
 **Expected Result**:
 * Message on command line:     
 -- CodeMetropolis Toolchain Mapping (c) University of Szeged, Department of Software Engineering     
--- Usage: java -jar mapping.jar -i <inputFile> -m <mappingFile> [-o <outputFile>]
+-- Usage: `java -jar mapping.jar -i <inputFile> -m <mappingFile> [-o <outputFile>]`
 	
 
 ***
@@ -157,7 +157,7 @@ java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\converterOutput.xm
 -- Mapping: Linking metrics to buildables done.    
 -- Mapping: Generating input for placing...     
 -- Mapping: Generating input for placing done.    
--- Output will be the default, mappingToPlacing.xml. 
+* Output will be the default, mappingToPlacing.xml. 
 	
 
 ***
@@ -176,7 +176,7 @@ java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\converterOutput.xm
 
 **Expected Result**:
 * Error: Incorrect command line arguments.
-* Usage: java -jar mapping.jar -i <inputFile> -m <mappingFile> [-o <outputFile>]
+* Usage: `java -jar mapping.jar -i <inputFile> -m <mappingFile> [-o <outputFile>]`
 	
 </hr>
 ***
@@ -239,7 +239,7 @@ java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\converterOutput.xm
 **Expected Result**: 
 * The tool will display an error message:      
 -- Error: Incorrect command line arguments.   
--- Usage: java -jar mapping.jar -i <inputFile> -m <mappingFile> [-o <outputFile>]   
+-- Usage: `java -jar mapping.jar -i <inputFile> -m <mappingFile> [-o <outputFile>]`   
 	
 
 ***
@@ -258,7 +258,7 @@ java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\converterOutput.xm
 **Expected Result**:
 * The tool will display an error message:     
 -- Error: Incorrect command line arguments.    
--- Usage: java -jar mapping.jar -i <inputFile> -m <mappingFile> [-o <outputFile>]
+-- Usage: `java -jar mapping.jar -i <inputFile> -m <mappingFile> [-o <outputFile>]`
 	
 
 ***
@@ -277,7 +277,7 @@ java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\converterOutput.xm
 **Expected Result**:
 * The tool will display an error message:         
 -- Error: Incorrect command line arguments.         
--- Usage: java -jar mapping.jar -i <inputFile> -m <mappingFile> [-o <outputFile>]
+-- Usage: `java -jar mapping.jar -i <inputFile> -m <mappingFile> [-o <outputFile>]`
 	
 
 ***
@@ -297,7 +297,7 @@ java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\converterOutput.xm
 **Expected Result**:
 * The tool will display an error message:       
 -- Error: Incorrect command line arguments.       
--- Usage: java -jar mapping.jar -i <inputFile> -m <mappingFile> [-o <outputFile>]
+-- Usage: `java -jar mapping.jar -i <inputFile> -m <mappingFile> [-o <outputFile>]`
 	
 
 ***
@@ -316,4 +316,4 @@ java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\converterOutput.xm
 **Expected Result**:
 * The tool will display an error message:      
 -- Error: Incorrect command line arguments.     
--- Usage: java -jar mapping.jar -i <inputFile> -m <mappingFile> [-o <outputFile>]
+-- Usage: `java -jar mapping.jar -i <inputFile> -m <mappingFile> [-o <outputFile>]`
