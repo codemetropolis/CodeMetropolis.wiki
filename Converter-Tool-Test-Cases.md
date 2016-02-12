@@ -46,7 +46,7 @@
 
 **Expected Result**:
 * CodeMetropolis CDF Converter (c) University of Szeged, Department of Software Engineering
-* Usage: `java -jar converter.jar -i <input> -o <outputFile>`
+* Usage: `java -jar converter.jar -i <input> -o [<outputFile>]`
 
 ***
 	
@@ -97,7 +97,7 @@
 **Expected Result**:
 * The tool will display an error message:       
 ⋅⋅ Error: Incorrect command line arguments.         
-⋅⋅ Usage: `java -jar placing.jar -i <inputFile> [-o <outputFile>] [-m]`        
+⋅⋅ Usage: `java -jar converter.jar -i <input> -o [<outputFile>]`           
 	
 ***
 	
@@ -114,4 +114,4 @@
 **Expected Result**:
 * The tool will display an error message:        
 ⋅⋅ Error: Incorrect command line arguments.       
-⋅⋅ Usage: `java -jar converter.jar -i <input> -o <outputFile>`        
+⋅⋅ Usage: `java -jar converter.jar -i <input> -o [<outputFile>]`        
