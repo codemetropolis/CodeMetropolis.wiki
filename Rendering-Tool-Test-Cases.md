@@ -9,7 +9,7 @@
 
 **Steps:**
 * Open a command line. 
-* Run Rendering Tool with a valid input and valid world path, for example: java -jar codemetropolis-toolchain-rendering-1.3.jar -i Modules\Placing_output.xml -w Modules\World"
+* Run Rendering Tool with a valid input and valid world path, for example: java -jar codemetropolis-toolchain-rendering-1.3.jar -i Modules\Placing_output.xml -w Modules\World
 
 **Expected result:**
 * The Rendering tool will be successfully executed with the following messages:    
@@ -36,8 +36,7 @@
 * Run Rendering Tool with an invalid input file and valid world path, for example: java -jar codemetropolis-toolchain-rendering-1.3.jar -i g:\Modules\Placing_output.xml -w Modules\World
 
 **Expected result:** 
-* Rendering tool will display an error message:     
--- Error: The given input XML does not exits.
+* Rendering tool will display an error message: Error: The given input XML does not exits.
 	
 
 ***
@@ -54,8 +53,7 @@
 * Run Rendering Tool with a valid input file and an invalid world path, for example: java -jar codemetropolis-toolchain-rendering-1.3.jar -i Modules\Placing_output.xml -w g:\Modules\World
 
 **Expected result:**
-* The program will display an error message:    
--- Error: The given path of world cannot found! 
+* The program will display an error message: Error: The given path of world cannot found! 
 	
 
 
@@ -75,7 +73,7 @@
 **Expected result:**
 * The program will display the following message:     
 -- CodeMetropolis Toolchain Rendering (c) University of Szeged, Department of Software Engineering     
--- Usage: java -jar rendering.jar -i <inputFile> -world <worldPath>
+-- Usage: `java -jar rendering.jar -i <inputFile> -world <worldPath>`
 
 
 ***
@@ -118,7 +116,7 @@
 **Expected result:** 
 * The Rendering tool will display an error message:   
 -- Error: Incorrect command line arguments.    
--- Usage: java -jar rendering.jar -i <inputFile> -world <worldPath>
+-- Usage: `java -jar rendering.jar -i <inputFile> -world <worldPath>`
 
 
 ***
@@ -137,7 +135,7 @@
 **Expected result:**
 * The tool will display an error message:    
 -- Error: Incorrect command line arguments.     
--- Usage: java -jar rendering.jar -i <inputFile> -world <worldPath>
+-- Usage: `java -jar rendering.jar -i <inputFile> -world <worldPath>`
 	
 
 ***
@@ -156,4 +154,4 @@
 **Expected result:**
 * The tool will display an error message:     
 -- Error: Incorrect command line arguments.     
--- Usage: java -jar rendering.jar -i <inputFile> -world <worldPath>
+-- Usage: `java -jar rendering.jar -i <inputFile> -world <worldPath>`
