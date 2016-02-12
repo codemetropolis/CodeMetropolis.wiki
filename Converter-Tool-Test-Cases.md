@@ -61,12 +61,12 @@
 * Run Converter Tool with a valid input and with valid -o parameter, for example: java -jar converter.jar -i Modules\Modules.graph -o Modules\Converter_output.xml
 
 **Expected Result**:
-* The Converter tool will be successfully executed with the following messages: 
-⋅⋅ Converter: Converting input to CDF format...
-⋅⋅ Converter: Converting input to CDF format done.
-⋅⋅ Converter: Printing CDF document...
-⋅⋅ Converter: Printing CDF document done.
-⋅⋅ The output XML will be generated to the given path with the given name. 
+* The Converter tool will be successfully executed with the following messages:    
+⋅⋅ Converter: Converting input to CDF format...    
+⋅⋅ Converter: Converting input to CDF format done.    
+⋅⋅ Converter: Printing CDF document...   
+⋅⋅ Converter: Printing CDF document done.      
+⋅⋅ The output XML will be generated to the given path with the given name.     
 	
 ***
 
@@ -95,9 +95,9 @@
 * Run Converter Tool with an empty input, for example: java -jar converter.jar -i
 
 **Expected Result**:
-* The tool will display an error message: 
-⋅⋅ Error: Incorrect command line arguments.
-⋅⋅ Usage: java -jar placing.jar -i <inputFile> [-o <outputFile>] [-m]
+* The tool will display an error message:       
+⋅⋅ Error: Incorrect command line arguments.         
+⋅⋅ Usage: java -jar placing.jar -i <inputFile> [-o <outputFile>] [-m]        
 	
 ***
 	
@@ -113,5 +113,5 @@
 
 **Expected Result**:
 * The tool will display an error message: 
-⋅⋅ Error: Incorrect command line arguments.
-⋅⋅ Usage: java -jar converter.jar -i <input> -o <outputFile>
+⋅⋅ Error: Incorrect command line arguments.       
+⋅⋅ Usage: java -jar converter.jar -i <input> -o <outputFile>        
