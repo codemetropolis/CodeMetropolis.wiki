@@ -10,7 +10,7 @@
 
 **Steps**:  
 * Open a command line. 
-* Run Mapping Tool with a valid input and valid mapping file, for example: java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\converterOutput.xml -m mapping.xml"
+* Run Mapping Tool with a valid input and valid mapping file, for example: java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\converterOutput.xml -m mapping.xml
 
 **Expected Result**:
 * The Mapping tool will be successfully executed with the following messages:    
@@ -120,7 +120,7 @@ java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\converterOutput.xm
 
 **Steps**:
 * Open a command line. 
-* Run Mapping Tool with a valid input, valid mapping file and with invalid -o parameter, for example:  java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\converterOutput.xml -m mapping.xml -o \Mapping_output.xml"
+* Run Mapping Tool with a valid input, valid mapping file and with invalid -o parameter, for example:  java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\converterOutput.xml -m mapping.xml -o \Mapping_output.xml
 
 **Expected Result**:
 * The Mapping tool will display an error message:    
@@ -234,7 +234,7 @@ java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\converterOutput.xm
 
 **Steps**:
 * Open a command line. 
-* Run Mapping Tool with a valid input and valid mapping file,  and with invalid nested value, for example: java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\converterOutput.xml -m mapping.xml -n false"
+* Run Mapping Tool with a valid input and valid mapping file,  and with invalid nested value, for example: java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\converterOutput.xml -m mapping.xml -n false
 
 **Expected Result**: 
 * The tool will display an error message:      
@@ -253,7 +253,7 @@ java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\converterOutput.xm
 
 **Steps**: 
 * Open a command line. 
-* Run Mapping Tool with an empty input and valid mapping file, for example: java -jar codemetropolis-toolchain-mapping-1.3.jar -i -m mapping.xml"
+* Run Mapping Tool with an empty input and valid mapping file, for example: java -jar codemetropolis-toolchain-mapping-1.3.jar -i -m mapping.xml
 
 **Expected Result**:
 * The tool will display an error message:     
