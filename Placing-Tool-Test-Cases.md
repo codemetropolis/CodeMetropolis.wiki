@@ -94,7 +94,7 @@
 * Run Placing Tool with a valid input and with invalid -o parameter, for example: java -jar codemetropolis-toolchain-placing-1.3.jar -i Modules\Mapping_output.xml -o g:\Modules\Placing_output.xml
 
 **Expected Result**:
-* The Placing tool will display an error message: Error: Output path cannot found!
+* The Placing tool will display an error message: Error: An error has occurred while writing the output file. For more information please check the log file.
 
 
 ***
