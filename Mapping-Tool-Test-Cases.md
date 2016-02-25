@@ -40,7 +40,7 @@
 * Run Mapping Tool with a valid input and invalid mapping file, for example: 
 java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\converterOutput.xml -m 12345.xml
 
-**Expected Result**: Mapping tool will display an error message: The system couldn't find the given mapping file. 
+**Expected Result**: Mapping tool will display an error message: Error: No mapping file was found on the given path. 
 	
 
 ***
@@ -61,7 +61,7 @@ java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\converterOutput.xm
 -- Mapping: Reading map file...    
 -- Mapping: Reading map file done.    
 -- Mapping: Reading graph file...    
--- Error: File Modules\converterOutput3333.xml not found!
+-- Error: No CDF file was found on the given path.
 
 
 ***
@@ -80,7 +80,7 @@ java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\converterOutput.xm
 **Expected Result**:
 * Message on command line:     
 -- CodeMetropolis Toolchain Mapping (c) University of Szeged, Department of Software Engineering     
--- Usage: `java -jar mapping.jar -i <inputFile> -m <mappingFile> [-o <outputFile>]`
+-- Usage: `java -jar mapping.jar -i <cdfFile> -m <mappingFile> [-o <outputFile>]`
 	
 
 ***
@@ -131,7 +131,7 @@ java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\converterOutput.xm
 -- Mapping: Linking metrics to buildables...     
 -- Mapping: Linking metrics to buildables done.    
 -- Mapping: Generating input for placing...    
--- Error: g:\Mapping_output.xml cannot found!
+-- Error: An error has occurred while writing the output file. For more information please check the log file.
 	
 
 ***
@@ -176,7 +176,7 @@ java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\converterOutput.xm
 
 **Expected Result**:
 * Error: Incorrect command line arguments.
-* Usage: `java -jar mapping.jar -i <inputFile> -m <mappingFile> [-o <outputFile>]`
+* Usage: `java -jar mapping.jar -i <cdfFile> -m <mappingFile> [-o <outputFile>]`
 	
 </hr>
 ***
@@ -239,7 +239,7 @@ java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\converterOutput.xm
 **Expected Result**: 
 * The tool will display an error message:      
 -- Error: Incorrect command line arguments.   
--- Usage: `java -jar mapping.jar -i <inputFile> -m <mappingFile> [-o <outputFile>]`   
+-- Usage: `java -jar mapping.jar -i <cdfFile> -m <mappingFile> [-o <outputFile>]`   
 	
 
 ***
@@ -258,7 +258,7 @@ java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\converterOutput.xm
 **Expected Result**:
 * The tool will display an error message:     
 -- Error: Incorrect command line arguments.    
--- Usage: `java -jar mapping.jar -i <inputFile> -m <mappingFile> [-o <outputFile>]`
+-- Usage: `java -jar mapping.jar -i <cdfFile> -m <mappingFile> [-o <outputFile>]`
 	
 
 ***
@@ -277,7 +277,7 @@ java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\converterOutput.xm
 **Expected Result**:
 * The tool will display an error message:         
 -- Error: Incorrect command line arguments.         
--- Usage: `java -jar mapping.jar -i <inputFile> -m <mappingFile> [-o <outputFile>]`
+-- Usage: `java -jar mapping.jar -i <cdfFile> -m <mappingFile> [-o <outputFile>]`
 	
 
 ***
@@ -297,7 +297,7 @@ java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\converterOutput.xm
 **Expected Result**:
 * The tool will display an error message:       
 -- Error: Incorrect command line arguments.       
--- Usage: `java -jar mapping.jar -i <inputFile> -m <mappingFile> [-o <outputFile>]`
+-- Usage: `java -jar mapping.jar -i <cdfFile> -m <mappingFile> [-o <outputFile>]`
 	
 
 ***
@@ -316,7 +316,7 @@ java -jar codemetropolis-toolchain-mapping-1.3.jar -i Modules\converterOutput.xm
 **Expected Result**:
 * The tool will display an error message:      
 -- Error: Incorrect command line arguments.     
--- Usage: `java -jar mapping.jar -i <inputFile> -m <mappingFile> [-o <outputFile>]`
+-- Usage: `java -jar mapping.jar -i <cdfFile> -m <mappingFile> [-o <outputFile>]`
 
 ***
 
