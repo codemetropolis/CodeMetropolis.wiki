@@ -30,7 +30,7 @@
 * Open a command line. 
 * Run Converter Tool with an invalid input file, for example: java -jar converter.jar -i g:\Modules\Modules.graph
 
-**Expected Result**: Converter tool will display an error message: Error: The given input graph does not exits.
+**Expected Result**: Converter tool will display an error message: Error: An error has occurred while converting to CDF format. For more information please check the log file.
 
 ***
 	
@@ -66,7 +66,7 @@
 ⋅⋅ Converter: Converting input to CDF format done.    
 ⋅⋅ Converter: Printing CDF document...   
 ⋅⋅ Converter: Printing CDF document done.      
-⋅⋅ The output XML will be generated to the given path with the given name.     
+* The output XML will be generated to the given path with the given name.     
 	
 ***
 
@@ -80,7 +80,7 @@
 * Open a command line. 
 * Run Converter Tool with a valid input and with invalid -o parameter, for example: java -jar converter.jar -i Modules\Modules.graph -o g:\Modules\Converter_output.xml
 
-**Expected Result**:	The Converter tool will display an error message: output path cannot found!
+**Expected Result**:	The Converter tool will display an error message: Error: An error has occurred while converting to CDF format. For more information please check the log file.
 
 ***
 	
