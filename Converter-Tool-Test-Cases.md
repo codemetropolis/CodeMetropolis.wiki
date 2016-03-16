@@ -116,6 +116,8 @@
 ⋅⋅ Error: Incorrect command line arguments.       
 ⋅⋅ Usage: `java -jar converter.jar -i <input> -o [<outputFile>]`      
 
+***
+
 **Test ID**:	CON-008
 
 **Test name**:	Run Converter Tool with valid input and valid type
@@ -127,11 +129,11 @@
 * Run Converter Tool with a valid input and valid type for example: java -jar converter.jar -t sonarqube -i http://10.6.13.7:9000/api/  
 
 **Expected Result**:
-* The tool will generate the CDF file successful: 
--- Converter: Converting input to CDF format...
--- Converter: Converting input to CDF format done.
--- Converter: Printing CDF document...
--- Converter: Printing CDF document done.
+* The tool will generate the CDF file successful:    
+-- Converter: Converting input to CDF format...    
+-- Converter: Converting input to CDF format done.          
+-- Converter: Printing CDF document...      
+-- Converter: Printing CDF document done.    
 
 ***
 	
@@ -147,10 +149,10 @@
 
 **Expected Result**:
 * The tool will generate the CDF file successful: 
--- Converter: Converting input to CDF format...
--- Converter: Converting input to CDF format done.
--- Converter: Printing CDF document...
--- Converter: Printing CDF document done.
+-- Converter: Converting input to CDF format...      
+-- Converter: Converting input to CDF format done.      
+-- Converter: Printing CDF document...       
+-- Converter: Printing CDF document done.         
 	
 ***
 	
@@ -165,9 +167,9 @@
 * Run Converter Tool with an invalid input, valid type and valid parameter for example: java -jar converter.jar -t sonarqube -i http://10.6.13.7:9000/apitest/ -p projects=log4j
 
 **Expected Result**:
-* The tool will display an error message: 
--- Converter: Converting input to CDF format...
--- Error: An error has occurred while converting to CDF format. For more information please check the log file.
+* The tool will display an error message:     
+-- Converter: Converting input to CDF format...      
+-- Error: An error has occurred while converting to CDF format. For more information please check the log file.         
 
 ***
 	
@@ -182,8 +184,8 @@
 * Run Converter Tool with a valid input, invalid type and valid parameter for example: java -jar converter.jar -t sonarqubetest -i http://10.6.13.7:9000/api/ -p projects=log4j
 
 **Expected Result**:
-* The tool will display an error message: 
--- Error: Converter with the given identifier does not exist.
+* The tool will display an error message:      
+-- Error: Converter with the given identifier does not exist.     
 	
 ***
 
@@ -197,9 +199,9 @@
 * Run Converter Tool with a valid input, valid type and invalid paramter for example: java -jar converter.jar -t sonarqube -i http://10.6.13.7:9000/api/ -p projects=log4j,test
 
 **Expected Result**:
-* The tool will display an error message: 
--- Converter: Converting input to CDF format...
--- Error: An error has occurred while converting to CDF format. For more information please check the log file.
+* The tool will display an error message:   
+-- Converter: Converting input to CDF format...       
+-- Error: An error has occurred while converting to CDF format. For more information please check the log file.         
 
 ***
 	
@@ -214,9 +216,9 @@
 * Run Converter Tool with a valid input, valid type and empty paramter for example: java -jar converter.jar -t sonarqube -i http://10.6.13.7:9000/api/ -p
 
 **Expected Result**:
-* The tool will display an error message: 
--- Incorrect command line arguments.
--- Usage: `java -jar converter.jar -i <input> -o <outputFile>`
+* The tool will display an error message:     
+-- Incorrect command line arguments.     
+-- Usage: `java -jar converter.jar -i <input> -o <outputFile>`   
 	
 ***
 	
@@ -231,7 +233,7 @@
 * Run Converter Tool with a valid input, valid type and empty paramter for example: java -jar converter.jar -t -i http://10.6.13.7:9000/api/ -p projects=log4j
 
 **Expected Result**:
-* The tool will display an error message: 
--- Incorrect command line arguments.
--- Usage: `java -jar converter.jar -i <input> -o <outputFile>`
+* The tool will display an error message:    
+-- Incorrect command line arguments.    
+-- Usage: `java -jar converter.jar -i <input> -o <outputFile>`   
   
