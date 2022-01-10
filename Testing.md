@@ -4,6 +4,7 @@
 * [TC_001](TG_001.TC_001)
 * [TC_002](TG_001.TC_002)
 * [TC_003](TG_001.TC_003)
+* [TC_004](TG_001.TC_004)
 
 **TG_002** - Test group for _mapping_ program related test cases
 
