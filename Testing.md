@@ -11,3 +11,9 @@
 **TG_003** - Test group for _placing_ program related test cases
 
 **TG_004** - Test group for _rendering_ program related test cases
+
+**TG_005** - Test group for _rendering_ program related test cases
+
+**TG_006** - Test group for _rendering_ program related test cases
+
+**TG_007** - Test group for _rendering_ program related test cases
