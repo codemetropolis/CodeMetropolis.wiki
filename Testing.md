@@ -24,5 +24,6 @@
 * [TC_010](TG_002.TC_010)
 
 **TG_003** - Test group for _placing_ program related test cases
+* [TC_001](TG_003.TC_001)
 
 **TG_004** - Test group for _rendering_ program related test cases
