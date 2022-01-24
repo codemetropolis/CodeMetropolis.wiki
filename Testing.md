@@ -23,6 +23,7 @@
 * [TC_008](TG_002.TC_008)
 * [TC_009](TG_002.TC_009)
 * [TC_010](TG_002.TC_010)
+* [TC_011](TG_002.TC_011)
 
 **TG_003** - Test group for _placing_ program related test cases
 * [TC_001](TG_003.TC_001)
