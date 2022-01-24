@@ -11,6 +11,8 @@
 * [TC_008](TG_001.TC_008)
 * [TC_009](TG_001.TC_009)
 * [TC_010](TG_010.TC_010)
+* [TC_011](TG_010.TC_011)
+* [TC_012](TG_010.TC_012)
 
 **TG_002** - Test group for _mapping_ program related test cases
 * [TC_001](TG_002.TC_001)
